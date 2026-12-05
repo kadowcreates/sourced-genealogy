@@ -6,7 +6,7 @@ A short human (or second-pass) check after a burst of research. Use the card tha
 
 **Good.** Each new or merged row has a source and a label. Identity rests on dates, places, and family context, not a name alone. Living people were not expanded. Negatives were logged. Withdrawn candidates were marked, not deleted. Weak leads stayed `guess` or `family-reported`.
 
-**Red flags.** A new ancestor comes from one user tree or memorial. Two people were merged on a name and year. A label was upgraded without an image or primary record. The tree grew but source quality did not.
+**Red flags.** A new ancestor comes from one user tree or memorial. Two people were merged on a name and year. A label was upgraded without an image or an original source. The tree grew but source quality did not.
 
 **Reject when.** The source is missing, does not support the claim, or another same-name person remains plausible.
 
@@ -18,7 +18,7 @@ A short human (or second-pass) check after a burst of research. Use the card tha
 
 ## After a Find a Grave or tree sweep
 
-**Good.** Memorials and user trees were logged as leads. New sheet rows were added only when a record tied the person to the tree. Burial facts stay `guess` or `likely` until a primary record or a readable contemporary stone image supports them.
+**Good.** Memorials and user trees were logged as leads. New sheet rows were added only when a record tied the person to the tree. Burial facts stay `guess` or `likely` until an original record or a readable contemporary stone image supports them.
 
 **Red flags.** Memorial text copied as `confirmed`. Plot numbers entered in the sheet. A user tree used to merge identities.
 

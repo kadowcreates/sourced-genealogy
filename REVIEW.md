@@ -30,10 +30,10 @@ Kept the purpose, changed the rule, the storage, or the scope.
 
 | Idea | What changed and why |
 |---|---|
-| Confidence tiers (Strong / Moderate / Speculative) | Replaced with four labels: `confirmed`, `likely`, `guess`, `family-reported`. `confirmed` requires a primary record (or its image) matching name, date, and place — stricter than "one primary source" or "two sources agree." |
+| Confidence tiers (Strong / Moderate / Speculative) | Replaced with four labels: `confirmed`, `likely`, `guess`, `family-reported`. `confirmed` requires primary information from an original source (or its image) matching name, date, and place — stricter than "one primary source" or "two sources agree." |
 | "Avoid exact birth dates for living people even in a private tree" | A private tree may hold living-person dates if the owner wants that (common practice). The *default sheet* still shows living people as name and relationship only; a separate private store holds details. Identifier numbers and current addresses are never stored. |
 | Markdown vault of person files | Default workspace is one spreadsheet row per person, plus a log and a transcriptions document. Easier to audit and to back up as a dated copy. |
-| "At least two independent sources before a claim is established" | Not the test for `confirmed`. Two independent secondaries can support `likely`. A single matching primary record can be `confirmed`. User trees never count toward either. |
+| "At least two independent sources before a claim is established" | Not the test for `confirmed`. Two independent sources, at least one derivative or secondary, can support `likely`. A single original source with matching primary information can be `confirmed`. User trees never count toward either. |
 | Find a Grave sweep as a workstream | Allowed only as a lead-gathering pass. Memorials do not prove facts or justify merges, and plot numbers stay out of the sheet. |
 | Interview-a-relative workflow | The researcher never contacts relatives. Questions are drafted for the user to send. |
 | Country archive guides | Rewritten short, with free sources first and paid sources marked as needing an explicit yes. Added Luxembourg, Czech lands / Porta fontium, Wisconsin, China treaty ports, and New Zealand; kept only brief pointers for Germany, England and Wales, Poland, the US in general, and Australia. |

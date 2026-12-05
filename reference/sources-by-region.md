@@ -6,9 +6,9 @@ URLs and access rules change. Treat this list as a starting map, not as current 
 
 ## General practice
 
-- **FamilySearch** (https://www.familysearch.org/) — free account; huge image and index collections worldwide. Read-only: do not attach sources, save records to a tree, or merge online persons. Prefer the record image over the index or the public user tree. Wait at least 30 seconds between results pages. Stop on a 429.
+- **FamilySearch** (https://www.familysearch.org/) — free account, which the user signs in to (the assistant never does); huge image and index collections worldwide. Read-only: do not attach sources, save records to a tree, or merge online persons. Prefer the record image over the index or the public user tree. Wait at least 30 seconds between results pages. Stop on a 429.
 - **Find a Grave, BillionGraves, user trees** — leads only. A memorial is not a death record.
-- **Chronicling America** and other free newspaper platforms — obituaries and notices are secondary; they often point to a primary record.
+- **Chronicling America** and other free newspaper platforms — obituaries and notices usually give secondary information; they often point to an original record.
 - **National archives catalogs** — good for file titles and request numbers. A catalog hit is not a transcribed record.
 
 Do not infer ethnicity from a place or a surname. Record the jurisdiction the document names.
@@ -42,7 +42,7 @@ Records are split by former state, denomination, and archive. Civil registration
 
 - Church books (Kirchenbücher) are the core source before civil registration. Catholic registers are often on Matricula (https://data.matricula-online.eu/, free, browse by parish). Protestant registers are often on Archion (paid — only with the user's yes).
 - FamilySearch has many German church and civil images, unevenly indexed.
-- Ortsfamilienbücher (compiled village genealogies, some at https://www.online-ofb.de/) are secondary. Use them as leads.
+- Ortsfamilienbücher (compiled village genealogies, some at https://www.online-ofb.de/) are authored works. Use them as leads.
 - Earlier handwriting is often Kurrent or Sütterlin; transcribe conservatively and mark `[illegible]`.
 - Mecklenburg and other northern states have their own archive portals and emigration lists; search the state archive for the historical duchy or province, not only a modern federal state.
 

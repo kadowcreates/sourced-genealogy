@@ -1,6 +1,6 @@
 # GEDCOM export
 
-GEDCOM 5.5.1 (`.ged`) is the usual way to move a tree into other genealogy software or a later login-protected family site. Export only when the user asks. Redact first.
+GEDCOM 5.5.1 (`.ged`) is the usual way to move a tree into other genealogy software or a later login-protected family site. GEDCOM 7.0 (FamilySearch, 2021) is the current standard, but more programs still import 5.5.1 reliably. Use 7.0 only when the receiving program says it reads it. Export only when the user asks. Redact first.
 
 ## Before you export
 
