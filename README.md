@@ -22,7 +22,7 @@ Anyone who wants to trace a family backward from known relatives, then bring eac
 | [reference/transcription-template.md](reference/transcription-template.md) | Line-by-line transcription, including `[illegible]`. |
 | [reference/audit-checklist.md](reference/audit-checklist.md) | Pre-pause backup, sync, privacy, log, and transcription check. |
 | [reference/sources-by-region.md](reference/sources-by-region.md) | Free starting points, including Luxembourg, Czech / Porta fontium, Wisconsin, China treaty ports, and New Zealand. |
-| [reference/source-hierarchy.md](reference/source-hierarchy.md) | Primary vs secondary vs leads; freshness and independence. |
+| [reference/source-hierarchy.md](reference/source-hierarchy.md) | Standard terms (original, derivative, and authored sources; primary and secondary information; direct, indirect, and negative evidence), the Genealogical Proof Standard, freshness, and independence. |
 | [reference/witness-network.md](reference/witness-network.md) | Witnesses, godparents, informants, and recurring neighbors. |
 | [reference/hypotheses.md](reference/hypotheses.md) | Testable theories with a decisive record. |
 | [reference/timeline-gaps.md](reference/timeline-gaps.md) | Expected records that have not been found. |
@@ -45,7 +45,7 @@ Do not publish a tree, contact relatives, or use paid sites or DNA unless you ha
 
 ## Defaults that differ from some other kits
 
-- Four confidence labels, including `family-reported`. `confirmed` needs a primary record (or its image) that matches name, date, and place — not merely "two sources agree."
+- Four confidence labels, including `family-reported`. `confirmed` needs primary information from an original source (or its image) that matches name, date, and place, or a conclusion that meets the Genealogical Proof Standard — not merely "two sources agree."
 - A spreadsheet row per person, not a folder of per-person notes. Optional network, hypothesis, gap, and unresolved lists sit beside the sheet.
 - User trees and memorial sites are leads only.
 - Paid research sites, once permitted, are read-only. Online trees are never edited.

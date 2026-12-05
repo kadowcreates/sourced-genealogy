@@ -1,5 +1,5 @@
 ---
-name: Sourced genealogy research
+name: sourced-genealogy
 description: Use when doing genealogy or family-history research; building, updating, or auditing a sourced family tree; transcribing records, letters, or photos; dating photographs; or preparing a private tree for a safe share or GEDCOM export.
 ---
 
@@ -41,6 +41,7 @@ Every fact in the sheet needs both a source (a link or a file citation) and a la
 - Never write a fact without both a source and a label.
 - Never upgrade a label without a record. A second copy of the same claim is not a second source.
 - Records beat family memory, user trees, and compiled websites.
+- Analyze with the field's standard terms: each source is original, derivative, or authored; each piece of information is primary, secondary, or undetermined; each piece of evidence is direct, indirect, or negative. A conclusion is proved when it meets the Genealogical Proof Standard. See [source-hierarchy.md](reference/source-hierarchy.md).
 - User and member trees, compiled genealogies, and Find a Grave (or similar memorial sites) are leads only. They can point you to a record. They cannot prove a fact or justify a merge.
 - When sources disagree, keep both versions in notes with the source for each. Use the [source hierarchy](reference/source-hierarchy.md). Do not silently pick one.
 - Do not infer ethnicity, nationality, or religion from a surname, a place, or a DNA label. Record only what a source states.
@@ -70,7 +71,8 @@ Follow [privacy-rules.md](reference/privacy-rules.md) on every write.
 - Never record Social Security numbers, alien (A-) numbers, passport numbers, certificate or registration numbers, volume/page or entry numbers, current addresses, streets, house numbers, ZIP codes, or grave plot numbers.
 - Never post, publish, or share the tree unless the user explicitly asks, and then only after [share-safely](reference/share-safely.md) redaction.
 - Never message, email, or contact relatives or anyone else. If a relative could help, draft the question for the user to send.
-- Do not sign up for, log into, or pay for paid genealogy sites, and do not buy DNA kits or records, without the user's explicit yes. Paid access, once granted, is read-only. Never create, save, attach, or edit records in an online tree (FamilySearch, Ancestry, and the like).
+- Signing in to any site, free or paid, is the user's step (FamilySearch, for example, needs a free account). Work read-only in a session the user has already signed into, and never type a password or create an account.
+- Do not use paid genealogy sites, and do not buy DNA kits or records, without the user's explicit yes. Paid access, once granted, is read-only. Never create, save, attach, or edit records in an online tree (FamilySearch, Ancestry, and the like).
 - Use polite rate limits. Wait at least 30 seconds between results pages on sites that throttle. Stop immediately on a 429 or a block page and log it. Do not hammer a site that refused a fetch.
 
 ## Photos and letters
