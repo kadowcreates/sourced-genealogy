@@ -7,7 +7,7 @@ GEDCOM 5.5.1 (`.ged`) is the usual way to move a tree into other genealogy softw
 Follow [share-safely.md](share-safely.md) and [privacy-rules.md](privacy-rules.md).
 
 - Living or possibly living people: omit them, or include them as a name (or `Living`) and relationship only, with no dates, places, or notes.
-- Strip Social Security, alien, passport, certificate, and registration numbers; current addresses; phone numbers; emails; and plot numbers from every record, including `NOTE`, `SOUR`, media paths, and the submitter block.
+- Strip Social Security, alien, and passport numbers; certificate, registration, entry, and volume/page numbers for possibly living people (keep them in `SOUR` citations for people with a death record); current addresses; phone numbers; emails; and plot numbers from every record, including `NOTE`, `SOUR`, media paths, and the submitter block.
 - Re-open the file and search for living names, modern dates, `@`, phone patterns, and street words before handing it over.
 
 ## Minimal valid shape

@@ -20,7 +20,7 @@ Run this before a planned pause, after a large pass, and whenever the user asks 
 
 - [ ] Possibly living people are name and relationship only on the default sheet.
 - [ ] Living-person details, if any, are only in the private store.
-- [ ] The sheet, log, and any page or export contain no Social Security, alien, passport, certificate, registration, or volume/page numbers; no current addresses, streets, house numbers, or postal codes; and no grave plot numbers.
+- [ ] The sheet, log, and any page or export contain no Social Security, alien, or passport numbers; no certificate, registration, entry, or volume/page numbers outside the citation of a person with a death record; no current addresses, streets, house numbers, or postal codes; and no grave plot numbers.
 - [ ] Nothing was posted or shared.
 
 ## Log and transcriptions

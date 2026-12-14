@@ -68,7 +68,8 @@ Before adding a person:
 Follow [privacy-rules.md](reference/privacy-rules.md) on every write.
 
 - A person is possibly living if they were born in the last 100 years and have no death record, or if they might still be alive. In the shared or default sheet they get **name and relationship only**. Full dates, places, and ages go in the private store. A purely private tree may keep living-person dates if the user asks; still never record the identifiers listed below.
-- Never record Social Security numbers, alien (A-) numbers, passport numbers, certificate or registration numbers, volume/page or entry numbers, current addresses, streets, house numbers, ZIP codes, or grave plot numbers.
+- Never record Social Security numbers, alien (A-) numbers, passport numbers, current addresses, streets, house numbers, ZIP codes, or grave plot numbers.
+- Certificate, registration, entry, and volume/page numbers may appear only in the citation of a fact about a person with a death record, because a complete citation needs them. Never record them for a possibly living person. See [privacy-rules.md](reference/privacy-rules.md).
 - Never post, publish, or share the tree unless the user explicitly asks, and then only after [share-safely](reference/share-safely.md) redaction.
 - Never message, email, or contact relatives or anyone else. If a relative could help, draft the question for the user to send.
 - Signing in to any site, free or paid, is the user's step (FamilySearch, for example, needs a free account). Work read-only in a session the user has already signed into, and never type a password or create an account.

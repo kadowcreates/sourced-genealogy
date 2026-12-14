@@ -12,7 +12,8 @@ Use this before any export, screenshot, prompt pasted into a public tool, or mes
 
 ## Redact sensitive and identifying data
 
-- [ ] Strip Social Security, alien, passport, certificate, registration, entry, and volume/page numbers.
+- [ ] Strip Social Security, alien, and passport numbers.
+- [ ] Strip certificate, registration, entry, and volume/page numbers anywhere except the citation of a person with a death record.
 - [ ] Strip current addresses, streets, house numbers, postal codes, and grave plot numbers.
 - [ ] Check notes, source text, media filenames, and screenshots (sidebars, tabs, autofill).
 - [ ] Prefer a citation over a scan when the scan shows a living person or a forbidden identifier.
