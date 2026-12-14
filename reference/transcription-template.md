@@ -9,7 +9,7 @@ Transcribe from the record image, letter, or photograph, not from an index. Keep
 
 - Date transcribed: YYYY-MM-DD
 - Document type: certificate | register | census | newspaper | letter | photo | other
-- Citation: [archive, collection, and enough to find the image again — no certificate, volume/page, or plot numbers in the people sheet; they may be stored only in this private transcription if needed to retrieve the image]
+- Citation: [archive, collection, and enough to find the image again; for a person with a death record, include the certificate, registration, entry, or volume/page number; never for a possibly living person; never plot numbers]
 - Image: [filename or local path]
 - People (ids): [id, id]
 - Language / script: [English; German Kurrent; Czech; etc.]
@@ -39,4 +39,4 @@ Transcribe from the record image, letter, or photograph, not from an index. Keep
 - If some letters are visible, you may add `[partial: best guess]` beside the mark. That is not a clear reading.
 - Do not correct spelling in the transcription. Note a standardized form in extracted facts or notes.
 - For photographs, transcribe any caption, stamp, or writing on the back, then date the image as in [photo-dating.md](photo-dating.md).
-- Strip or omit Social Security numbers, passport and certificate numbers, current addresses, and other forbidden identifiers from anything that might be shared. If a number is required to retrieve the record later, keep it only in the private store, not in the people sheet.
+- Strip or omit Social Security numbers, passport numbers, current addresses, and other forbidden identifiers from anything that might be shared. Record numbers follow [privacy-rules.md](privacy-rules.md): in the citation for a person with a death record, never for a possibly living person.

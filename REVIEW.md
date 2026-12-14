@@ -37,7 +37,7 @@ Kept the purpose, changed the rule, the storage, or the scope.
 | Find a Grave sweep as a workstream | Allowed only as a lead-gathering pass. Memorials do not prove facts or justify merges, and plot numbers stay out of the sheet. |
 | Interview-a-relative workflow | The researcher never contacts relatives. Questions are drafted for the user to send. |
 | Country archive guides | Rewritten short, with free sources first and paid sources marked as needing an explicit yes. Added Luxembourg, Czech lands / Porta fontium, Wisconsin, China treaty ports, and New Zealand; kept only brief pointers for Germany, England and Wales, Poland, the US in general, and Australia. |
-| Privacy / share mode | Combined with a harder never-record list (SSN, alien and passport numbers, certificate and registration numbers, current addresses, plot numbers) and a ban on posting the tree unless the user asks. |
+| Privacy / share mode | Combined with a harder never-record list (SSN, alien and passport numbers, current addresses, plot numbers; certificate and registration numbers only in citations for people with a death record) and a ban on posting the tree unless the user asks. |
 | Review cards and "before you add an ancestor" | Rewritten against this skill's labels, the never-merge rule, and withdrawn-candidate rows that are marked, not deleted. |
 | GEDCOM privacy | Export only on request; living people omitted or reduced to name and relationship; labels and sources carried into notes. |
 | Autoresearch loop (goal / metric / iterations) | Replaced with: keep digging autonomously through the next planned searches, log as you go, and run a pre-pause audit rather than a numeric "minimize open gaps" target. |
